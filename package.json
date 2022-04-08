@@ -3,9 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "dev": "tsc && node ./bin/www",
+    "dev": "node init && tsc && node ./bin/www",
     "type": "module",
-    "start": "yarn tsc && node lib/app.js",
+    "start": "node init && yarn tsc && node lib/app.js",
     "test": "jest"
   },
   "dependencies": {
